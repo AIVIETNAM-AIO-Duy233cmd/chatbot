@@ -1,12 +1,65 @@
-
-{
-    "greeting": "Xin chào! Mình là chatbot hỗ trợ khách hàng của cửa hàng trực tuyến (bản demo). Bạn muốn tìm hiểu sản phẩm, giá bán, đặt hàng, vận chuyển hay chính sách đổi trả?",
-
-    "bot_info": "Mình là chatbot Rule-Based: nhận diện các từ khóa trong câu hỏi và trả lời theo nội dung đã được chuẩn bị sẵn. Mình có thể hướng dẫn mua hàng, thanh toán, vận chuyển và hậu mãi, nhưng chưa thể tự xem đơn hàng hay giá, tồn kho theo thời gian thực.",
-
-    "thanks": "Rất vui vì đã hỗ trợ được bạn! Nếu cần thêm thông tin về sản phẩm, đơn hàng hoặc chính sách mua sắm, bạn cứ đặt câu hỏi nhé.",
-
-    "goodbye": "Cảm ơn bạn đã ghé cửa hàng! Chúc bạn mua sắm thuận lợi và hẹn gặp lại.",
-
-    "unknown": "Xin lỗi, mình chưa nhận diện được câu hỏi này. Bạn có thể hỏi rõ hơn, chẳng hạn: “Cách đặt hàng?”, “Phí ship bao nhiêu?”, “Kiểm tra đơn hàng ở đâu?” hoặc “Chính sách đổi trả thế nào?”."
-}
+[
+    {
+        "intent": "greeting",
+        "keywords": [
+            "xin chào",
+            "chào shop",
+            "chào bạn",
+            "hello",
+            "hi shop",
+            "hi",
+            "alo shop",
+            "chào buổi sáng",
+            "chào buổi tối"
+        ],
+        "response": "Xin chào! Mình là chatbot hỗ trợ khách hàng của cửa hàng trực tuyến (bản demo). Bạn muốn tìm hiểu sản phẩm, giá bán, đặt hàng, vận chuyển hay chính sách đổi trả?"
+    },
+    {
+        "intent": "bot_info",
+        "keywords": [
+            "bạn là ai",
+            "chatbot là gì",
+            "chatbot làm gì",
+            "bot là gì",
+            "bạn hỗ trợ gì",
+            "shop hỗ trợ gì",
+            "hỗ trợ những gì",
+            "bạn có thể giúp gì",
+            "chức năng chatbot",
+            "bạn làm được gì",
+            "tôi đang nói chuyện với ai"
+        ],
+        "response": "Mình là chatbot Rule-Based: nhận diện các từ khóa trong câu hỏi và trả lời theo nội dung đã được chuẩn bị sẵn. Mình có thể hướng dẫn mua hàng, thanh toán, vận chuyển và hậu mãi, nhưng chưa thể tự xem đơn hàng hay giá, tồn kho theo thời gian thực."
+    },
+    {
+        "intent": "thanks",
+        "keywords": [
+            "cảm ơn",
+            "cám ơn",
+            "thank you",
+            "thanks",
+            "cảm ơn shop",
+            "cảm ơn nhiều",
+            "thank shop"
+        ],
+        "response": "Rất vui vì đã hỗ trợ được bạn! Nếu cần thêm thông tin về sản phẩm, đơn hàng hoặc chính sách mua sắm, bạn cứ đặt câu hỏi nhé."
+    },
+    {
+        "intent": "goodbye",
+        "keywords": [
+            "tạm biệt",
+            "bye",
+            "goodbye",
+            "hẹn gặp lại",
+            "chào tạm biệt",
+            "bye bye",
+            "gặp lại sau"
+        ],
+        "response": "Cảm ơn bạn đã ghé cửa hàng! Chúc bạn mua sắm thuận lợi và hẹn gặp lại."
+    },
+    {
+        "intent": "unknown",
+        "keywords": [],
+        "response": "Xin lỗi, mình chưa nhận diện được câu hỏi này. Bạn có thể hỏi rõ hơn, chẳng hạn: “Cách đặt hàng?”, “Phí ship bao nhiêu?”, “Kiểm tra đơn hàng ở đâu?” hoặc “Chính sách đổi trả thế nào?”."
+    }
+]

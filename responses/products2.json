@@ -1,10 +1,76 @@
-
-{
-    "product_search": "Để tìm sản phẩm, bạn có thể nhập tên, loại sản phẩm hoặc từ khóa vào ô tìm kiếm trên website hoặc ứng dụng. Nếu có bộ lọc, hãy chọn danh mục, khoảng giá và đặc điểm mong muốn. Chatbot demo này chưa có danh mục sản phẩm để tự đề xuất mẫu cụ thể.",
-
-    "product_price": "Giá sản phẩm thường phụ thuộc vào mẫu, phiên bản và chương trình ưu đãi đang áp dụng. Bạn hãy mở trang chi tiết sản phẩm và chọn đúng phân loại để xem giá niêm yết tại thời điểm mua. Chatbot demo hiện chưa kết nối bảng giá thực tế nên không thể báo một con số chính xác.",
-
-    "product_stock": "Bạn hãy mở trang sản phẩm và kiểm tra trạng thái còn hàng hoặc hết hàng sau khi chọn đúng màu sắc, kích cỡ hay phiên bản. Nếu trang không hiển thị thông tin tồn kho, hãy liên hệ bộ phận hỗ trợ của cửa hàng. Chatbot demo chưa truy cập được tồn kho theo thời gian thực.",
-
-    "promotion": "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán. Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng. Chatbot demo không xác nhận mã nào còn hiệu lực ở thời điểm hiện tại."
-}
+[
+    {
+        "intent": "product_search",
+        "keywords": [
+            "tìm sản phẩm",
+            "tìm hàng",
+            "tư vấn sản phẩm",
+            "giới thiệu sản phẩm",
+            "có bán",
+            "shop bán gì",
+            "cửa hàng bán gì",
+            "danh mục sản phẩm",
+            "loại sản phẩm",
+            "có mẫu nào",
+            "tìm mua",
+            "gợi ý sản phẩm"
+        ],
+        "response": "Để tìm sản phẩm, bạn có thể nhập tên, loại sản phẩm hoặc từ khóa vào ô tìm kiếm trên website hoặc ứng dụng. Nếu có bộ lọc, hãy chọn danh mục, khoảng giá và đặc điểm mong muốn. Chatbot demo này chưa có danh mục sản phẩm để tự đề xuất mẫu cụ thể."
+    },
+    {
+        "intent": "product_price",
+        "keywords": [
+            "giá sản phẩm",
+            "giá bao nhiêu",
+            "bao nhiêu tiền",
+            "xem giá",
+            "giá của",
+            "giá mẫu này",
+            "giá tiền",
+            "báo giá",
+            "giá bán",
+            "mức giá",
+            "giá con này",
+            "giá sp",
+            "giá chiếc này"
+        ],
+        "response": "Giá sản phẩm thường phụ thuộc vào mẫu, phiên bản và chương trình ưu đãi đang áp dụng. Bạn hãy mở trang chi tiết sản phẩm và chọn đúng phân loại để xem giá niêm yết tại thời điểm mua. Chatbot demo hiện chưa kết nối bảng giá thực tế nên không thể báo một con số chính xác."
+    },
+    {
+        "intent": "product_stock",
+        "keywords": [
+            "còn hàng",
+            "hết hàng",
+            "có sẵn không",
+            "còn trong kho",
+            "tồn kho",
+            "kiểm tra tồn kho",
+            "còn size",
+            "còn màu",
+            "hàng còn không",
+            "sản phẩm còn không",
+            "còn mẫu này không",
+            "còn bán không"
+        ],
+        "response": "Bạn hãy mở trang sản phẩm và kiểm tra trạng thái còn hàng hoặc hết hàng sau khi chọn đúng màu sắc, kích cỡ hay phiên bản. Nếu trang không hiển thị thông tin tồn kho, hãy liên hệ bộ phận hỗ trợ của cửa hàng. Chatbot demo chưa truy cập được tồn kho theo thời gian thực."
+    },
+    {
+        "intent": "promotion",
+        "keywords": [
+            "khuyến mãi",
+            "mã giảm giá",
+            "mã ưu đãi",
+            "voucher",
+            "ưu đãi",
+            "giảm giá",
+            "săn sale",
+            "sale",
+            "flash sale",
+            "giảm bao nhiêu",
+            "chương trình giảm giá",
+            "coupon",
+            "mã freeship"
+        ],
+        "response": "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán. Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng. Chatbot demo không xác nhận mã nào còn hiệu lực ở thời điểm hiện tại."
+    }
+]
