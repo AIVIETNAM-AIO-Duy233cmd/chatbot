@@ -1,0 +1,193 @@
+{
+  "greeting": [
+    "Xin chào shop",
+    "Hello",
+    "Hi shop, mình cần tư vấn",
+    "Chào bạn",
+    "Alo shop",
+    "Xin chao shop",
+    "Chào buổi tối",
+    "HI SHOP",
+    "Chào buổi sáng"
+  ],
+  "bot_info": [
+    "Bạn là ai?",
+    "Chatbot làm gì?",
+    "Bạn hỗ trợ gì?",
+    "Shop hỗ trợ gì vậy?",
+    "Tôi đang nói chuyện với ai?",
+    "Bạn có thể giúp gì?",
+    "Chatbot là gì?",
+    "Bạn làm được gì?"
+  ],
+  "thanks": [
+    "Cảm ơn",
+    "Cám ơn shop",
+    "Thanks",
+    "Cảm ơn nhiều nhé",
+    "Cam on shop",
+    "Thank you",
+    "Thanks shop",
+    "Cám ơn rất nhiều"
+  ],
+  "goodbye": [
+    "Tạm biệt",
+    "Bye",
+    "Hẹn gặp lại",
+    "Tam biet",
+    "Bye bye",
+    "Goodbye",
+    "Chào tạm biệt",
+    "Gặp lại sau"
+  ],
+  "product_search": [
+    "Shop có bán áo khoác không?",
+    "Mình muốn tìm sản phẩm",
+    "Shop bán gì vậy?",
+    "Tư vấn sản phẩm giúp mình",
+    "Tôi muốn tìm hàng",
+    "Cửa hàng bán gì?",
+    "Có mẫu nào để chọn không?",
+    "Bạn gợi ý sản phẩm giúp tôi",
+    "Shop có bán giày không?"
+  ],
+  "product_price": [
+    "Sản phẩm này giá bao nhiêu?",
+    "Mẫu này bao nhiêu tiền?",
+    "Cho mình xem giá sản phẩm",
+    "Gia bao nhieu?",
+    "Giá sp này thế nào?",
+    "Báo giá mẫu này giúp",
+    "Cho mình xem giá",
+    "Gia san pham bao nhieu?",
+    "Mức giá ra sao?"
+  ],
+  "product_stock": [
+    "Mẫu này còn hàng không?",
+    "Sản phẩm có sẵn không?",
+    "Kiểm tra tồn kho giúp mình",
+    "Con hang khong?",
+    "Hết hàng rồi à?",
+    "Hàng còn trong kho không?",
+    "Shop còn size M không?",
+    "Tồn kho còn không?"
+  ],
+  "promotion": [
+    "Shop có khuyến mãi không?",
+    "Có mã giảm giá nào?",
+    "Mình muốn xem ưu đãi",
+    "Có voucher không?",
+    "Hôm nay có sale không?",
+    "Mã sale còn không?",
+    "Có mã voucher không?",
+    "Khuyen mai gi vay?",
+    "Có coupon không?"
+  ],
+  "place_order": [
+    "Cách đặt hàng thế nào?",
+    "Hướng dẫn đặt hàng",
+    "Mình muốn đặt mua",
+    "Mua hàng như thế nào?",
+    "Làm sao đặt hàng?",
+    "Cach dat hang?",
+    "Mình muốn thêm vào giỏ hàng",
+    "Cách mua hàng ra sao?",
+    "Tôi muốn tạo đơn hàng"
+  ],
+  "order_tracking": [
+    "Kiểm tra đơn hàng của tôi",
+    "Tôi muốn tra cứu đơn hàng",
+    "Đơn hàng đang ở đâu?",
+    "Đơn của tôi đến đâu?",
+    "Đh đang ở đâu?",
+    "Check đơn giúp",
+    "Cho xem trạng thái đơn hàng",
+    "Tra cuu don hang"
+  ],
+  "cancel_order": [
+    "Mình muốn hủy đơn hàng",
+    "Hủy đơn như thế nào?",
+    "Huy don giup minh",
+    "Cancel order",
+    "Hủy đơn đã đặt bằng cách nào?",
+    "Cach huy don?",
+    "Muốn hủy đơn",
+    "Hủy đặt hàng",
+    "Tôi không muốn nhận đơn"
+  ],
+  "payment_methods": [
+    "Phương thức thanh toán là gì?",
+    "Có hỗ trợ COD không?",
+    "Có thể chuyển khoản không?",
+    "Mình muốn thanh toán khi nhận hàng",
+    "Có thanh toán bằng thẻ không?",
+    "Mình muốn trả tiền khi nhận",
+    "Phương thức trả tiền thế nào?",
+    "Shop có ví điện tử không?",
+    "Co thanh toan cod khong?"
+  ],
+  "shipping_fee": [
+    "Phí ship bao nhiêu?",
+    "Phí vận chuyển thế nào?",
+    "Tiền ship bao nhiêu?",
+    "Chi phí ship là bao nhiêu?",
+    "Phí giao hàng bao nhiêu?",
+    "Chi phí ship bao nhiêu?",
+    "Ship có mất phí không?",
+    "Phi van chuyen la bao nhieu?",
+    "Giá vận chuyển là bao nhiêu?"
+  ],
+  "delivery_time": [
+    "Giao hàng bao lâu?",
+    "Bao giờ nhận được?",
+    "Thời gian giao hàng thế nào?",
+    "Ship mất bao lâu?",
+    "Bao lau nhan hang?",
+    "Khi nào nhận hàng?",
+    "Giao trong bao lâu?",
+    "Mấy ngày tới nơi?",
+    "Thời gian ship là bao lâu?"
+  ],
+  "return_policy": [
+    "Mình muốn đổi trả",
+    "Chính sách đổi trả ra sao?",
+    "Có được trả hàng không?",
+    "Doi tra nhu the nao?",
+    "Mình muốn đổi size",
+    "Doi tra hang the nao?",
+    "Đổi sản phẩm được không?",
+    "Hoàn hàng có được không?"
+  ],
+  "refund_policy": [
+    "Bao lâu hoàn tiền?",
+    "Khi nào nhận lại tiền?",
+    "Mình muốn hoàn tiền",
+    "Refund là gì?",
+    "Hoan tien bao lau?",
+    "Hoàn khoản tiền đã trả",
+    "Bao giờ có tiền hoàn?",
+    "Refund giúp mình"
+  ],
+  "warranty_policy": [
+    "Bảo hành bao lâu?",
+    "Chính sách bảo hành thế nào?",
+    "Sản phẩm có bảo hành không?",
+    "Bao hanh",
+    "Bao hanh bao lau?",
+    "Có phiếu bảo hành không?",
+    "Hết hạn bảo hành thì sao?",
+    "Điều kiện bảo hành là gì?",
+    "Bảo hành ở đâu?"
+  ],
+  "human_support": [
+    "Mình muốn gặp nhân viên tư vấn",
+    "Có hotline không?",
+    "Liên hệ hỗ trợ thế nào?",
+    "Nhờ nhân viên hỗ trợ giúp mình",
+    "Cho mình gặp người thật",
+    "Liên hệ shop thế nào?",
+    "Có tổng đài không?",
+    "Mình muốn gọi hotline",
+    "Liên hệ hỗ trợ trực tiếp"
+  ]
+}

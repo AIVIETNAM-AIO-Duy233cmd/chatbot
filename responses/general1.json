@@ -1,0 +1,12 @@
+
+{
+    "greeting": "Xin chào! Mình là chatbot hỗ trợ khách hàng của cửa hàng trực tuyến (bản demo). Bạn muốn tìm hiểu sản phẩm, giá bán, đặt hàng, vận chuyển hay chính sách đổi trả?",
+
+    "bot_info": "Mình là chatbot Rule-Based: nhận diện các từ khóa trong câu hỏi và trả lời theo nội dung đã được chuẩn bị sẵn. Mình có thể hướng dẫn mua hàng, thanh toán, vận chuyển và hậu mãi, nhưng chưa thể tự xem đơn hàng hay giá, tồn kho theo thời gian thực.",
+
+    "thanks": "Rất vui vì đã hỗ trợ được bạn! Nếu cần thêm thông tin về sản phẩm, đơn hàng hoặc chính sách mua sắm, bạn cứ đặt câu hỏi nhé.",
+
+    "goodbye": "Cảm ơn bạn đã ghé cửa hàng! Chúc bạn mua sắm thuận lợi và hẹn gặp lại.",
+
+    "unknown": "Xin lỗi, mình chưa nhận diện được câu hỏi này. Bạn có thể hỏi rõ hơn, chẳng hạn: “Cách đặt hàng?”, “Phí ship bao nhiêu?”, “Kiểm tra đơn hàng ở đâu?” hoặc “Chính sách đổi trả thế nào?”."
+}

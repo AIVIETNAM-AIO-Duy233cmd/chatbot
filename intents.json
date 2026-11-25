@@ -1,0 +1,22 @@
+{
+  "intents": [
+    "greeting",
+    "bot_info",
+    "thanks",
+    "goodbye",
+    "product_search",
+    "product_price",
+    "product_stock",
+    "promotion",
+    "place_order",
+    "order_tracking",
+    "cancel_order",
+    "payment_methods",
+    "shipping_fee",
+    "delivery_time",
+    "return_policy",
+    "refund_policy",
+    "warranty_policy",
+    "human_support"
+  ]
+}

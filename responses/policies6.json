@@ -1,0 +1,8 @@
+
+{
+    "return_policy": "Nếu muốn đổi hoặc trả sản phẩm, bạn hãy kiểm tra chính sách đổi trả chính thức của cửa hàng, bao gồm thời hạn yêu cầu, tình trạng sản phẩm và chứng từ cần có. Sau đó vào chi tiết đơn hàng để tìm chức năng yêu cầu đổi trả, hoặc liên hệ nhân viên hỗ trợ. Chatbot demo không tự quyết định sản phẩm có đủ điều kiện đổi trả.",
+
+    "refund_policy": "Việc hoàn tiền thường được xem xét sau khi yêu cầu hủy, trả hàng hoặc khiếu nại được chấp nhận theo chính sách cửa hàng. Thời gian nhận tiền còn phụ thuộc phương thức thanh toán và bên xử lý thanh toán. Bạn hãy kiểm tra trạng thái yêu cầu trong tài khoản hoặc liên hệ hỗ trợ; chatbot demo không truy cập tiến độ hoàn tiền thực tế.",
+
+    "warranty_policy": "Để biết sản phẩm có được bảo hành hay không, bạn hãy xem mục thông tin bảo hành ở trang sản phẩm, hóa đơn hoặc phiếu bảo hành. Cần kiểm tra thời hạn, điều kiện áp dụng và nơi tiếp nhận bảo hành của cửa hàng hoặc nhà sản xuất. Chatbot demo không thể xác minh thời hạn bảo hành của một đơn hàng cụ thể."
+}

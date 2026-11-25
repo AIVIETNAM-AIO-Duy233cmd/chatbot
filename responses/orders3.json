@@ -1,0 +1,8 @@
+
+{
+    "place_order": "Bạn chọn sản phẩm và phân loại phù hợp, thêm vào giỏ hàng, kiểm tra số lượng rồi chuyển sang thanh toán. Tiếp theo, nhập địa chỉ nhận hàng, chọn phương thức vận chuyển và thanh toán được hỗ trợ, kiểm tra tổng tiền và xác nhận đơn. Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu.",
+
+    "order_tracking": "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng. Chọn đơn cần xem để kiểm tra các trạng thái như đang xử lý, đang vận chuyển hoặc đã giao nếu hệ thống hiển thị. Chatbot demo không kết nối dữ liệu đơn hàng nên chưa thể tra cứu trực tiếp theo mã đơn.",
+
+    "cancel_order": "Bạn hãy mở chi tiết đơn hàng và tìm tùy chọn Hủy đơn nếu hệ thống còn cho phép. Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn; nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ. Việc có hủy được hay không phụ thuộc trạng thái đơn hàng và chính sách của cửa hàng."
+}
