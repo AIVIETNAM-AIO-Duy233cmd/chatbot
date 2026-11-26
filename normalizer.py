@@ -20,5 +20,4 @@ def normalize_question(text: str) -> str:
     }
     words = text.split()
     text = ' '.join(abbreviations.get(word, word) for word in words)
-    text = ''.join(text.split())
     return text
