@@ -1,6 +1,38 @@
-
-{
-    "shipping_fee": "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng. Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn. Chatbot demo không tự tính được phí giao hàng thực tế.",
-
-    "delivery_time": "Thời gian giao hàng dự kiến phụ thuộc vào địa chỉ nhận, kho xuất hàng, đơn vị vận chuyển và thời điểm đặt mua. Bạn hãy kiểm tra thời gian dự kiến ở bước thanh toán hoặc trong chi tiết đơn hàng sau khi đặt. Đây chỉ là thời gian ước tính; chatbot demo chưa có dữ liệu vận chuyển trực tiếp."
-}
+[
+    {
+        "intent": "shipping_fee",
+        "keywords": [
+            "phí vận chuyển",
+            "phí ship",
+            "ship bao nhiêu",
+            "tiền ship",
+            "phí giao hàng",
+            "giao hàng mất bao nhiêu tiền",
+            "giá ship",
+            "giá vận chuyển",
+            "chi phí vận chuyển",
+            "phí giao đến",
+            "ship có mất phí",
+            "tính phí ship"
+        ],
+        "response": "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng. Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn. Chatbot demo không tự tính được phí giao hàng thực tế."
+    },
+    {
+        "intent": "delivery_time",
+        "keywords": [
+            "giao hàng bao lâu",
+            "bao lâu nhận hàng",
+            "bao giờ nhận được",
+            "thời gian giao hàng",
+            "mấy ngày tới",
+            "khi nào giao tới",
+            "ship mất bao lâu",
+            "mất mấy ngày",
+            "giao trong bao lâu",
+            "khi nào nhận hàng",
+            "bao nhiêu ngày giao",
+            "thời gian ship"
+        ],
+        "response": "Thời gian giao hàng dự kiến phụ thuộc vào địa chỉ nhận, kho xuất hàng, đơn vị vận chuyển và thời điểm đặt mua. Bạn hãy kiểm tra thời gian dự kiến ở bước thanh toán hoặc trong chi tiết đơn hàng sau khi đặt. Đây chỉ là thời gian ước tính; chatbot demo chưa có dữ liệu vận chuyển trực tiếp."
+    }
+]

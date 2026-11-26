@@ -1,4 +1,21 @@
-
-{
-    "human_support": "Nếu bạn cần nhân viên hỗ trợ trực tiếp, hãy sử dụng mục Liên hệ, Trung tâm trợ giúp hoặc kênh chăm sóc khách hàng chính thức được công bố trên website hoặc ứng dụng của cửa hàng. Khi trao đổi về đơn hàng, hãy chuẩn bị mã đơn và mô tả vấn đề; không cung cấp mật khẩu hay mã OTP cho người hỗ trợ."
-}
+[
+    {
+        "intent": "human_support",
+        "keywords": [
+            "nhân viên tư vấn",
+            "gặp người thật",
+            "liên hệ hỗ trợ",
+            "liên hệ shop",
+            "hotline",
+            "chăm sóc khách hàng",
+            "gặp nhân viên",
+            "gặp tư vấn viên",
+            "số điện thoại shop",
+            "liên hệ cửa hàng",
+            "tổng đài",
+            "hỗ trợ trực tiếp",
+            "nói chuyện với nhân viên"
+        ],
+        "response": "Nếu bạn cần nhân viên hỗ trợ trực tiếp, hãy sử dụng mục Liên hệ, Trung tâm trợ giúp hoặc kênh chăm sóc khách hàng chính thức được công bố trên website hoặc ứng dụng của cửa hàng. Khi trao đổi về đơn hàng, hãy chuẩn bị mã đơn và mô tả vấn đề; không cung cấp mật khẩu hay mã OTP cho người hỗ trợ."
+    }
+]

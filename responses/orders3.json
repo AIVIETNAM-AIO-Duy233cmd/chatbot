@@ -1,8 +1,57 @@
-
-{
-    "place_order": "Bạn chọn sản phẩm và phân loại phù hợp, thêm vào giỏ hàng, kiểm tra số lượng rồi chuyển sang thanh toán. Tiếp theo, nhập địa chỉ nhận hàng, chọn phương thức vận chuyển và thanh toán được hỗ trợ, kiểm tra tổng tiền và xác nhận đơn. Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu.",
-
-    "order_tracking": "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng. Chọn đơn cần xem để kiểm tra các trạng thái như đang xử lý, đang vận chuyển hoặc đã giao nếu hệ thống hiển thị. Chatbot demo không kết nối dữ liệu đơn hàng nên chưa thể tra cứu trực tiếp theo mã đơn.",
-
-    "cancel_order": "Bạn hãy mở chi tiết đơn hàng và tìm tùy chọn Hủy đơn nếu hệ thống còn cho phép. Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn; nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ. Việc có hủy được hay không phụ thuộc trạng thái đơn hàng và chính sách của cửa hàng."
-}
+[
+    {
+        "intent": "place_order",
+        "keywords": [
+            "cách đặt hàng",
+            "đặt hàng thế nào",
+            "hướng dẫn đặt hàng",
+            "mua hàng như thế nào",
+            "làm sao đặt hàng",
+            "đặt mua",
+            "tạo đơn hàng",
+            "đặt đơn mới",
+            "đặt hàng ở đâu",
+            "làm thế nào để mua",
+            "cách mua hàng",
+            "thêm vào giỏ hàng",
+            "cách chốt đơn"
+        ],
+        "response": "Bạn chọn sản phẩm và phân loại phù hợp, thêm vào giỏ hàng, kiểm tra số lượng rồi chuyển sang thanh toán. Tiếp theo, nhập địa chỉ nhận hàng, chọn phương thức vận chuyển và thanh toán được hỗ trợ, kiểm tra tổng tiền và xác nhận đơn. Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu."
+    },
+    {
+        "intent": "order_tracking",
+        "keywords": [
+            "kiểm tra đơn hàng",
+            "tra cứu đơn hàng",
+            "đơn hàng đang ở đâu",
+            "theo dõi đơn",
+            "trạng thái đơn hàng",
+            "kiểm tra đơn",
+            "đơn của tôi đến đâu",
+            "đơn hàng của tôi đến đâu",
+            "theo dõi vận đơn",
+            "mã vận đơn",
+            "đơn đang ở đâu",
+            "đơn đi đến đâu",
+            "đơn đã giao chưa",
+            "đơn đã đến đâu",
+            "đơn hàng của tôi đâu rồi"
+        ],
+        "response": "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng. Chọn đơn cần xem để kiểm tra các trạng thái như đang xử lý, đang vận chuyển hoặc đã giao nếu hệ thống hiển thị. Chatbot demo không kết nối dữ liệu đơn hàng nên chưa thể tra cứu trực tiếp theo mã đơn."
+    },
+    {
+        "intent": "cancel_order",
+        "keywords": [
+            "hủy đơn hàng",
+            "hủy đơn",
+            "muốn hủy đơn",
+            "hủy đặt hàng",
+            "cancel order",
+            "hủy đơn đã đặt",
+            "cách hủy đơn",
+            "hủy đơn mua",
+            "không muốn nhận đơn"
+        ],
+        "response": "Bạn hãy mở chi tiết đơn hàng và tìm tùy chọn Hủy đơn nếu hệ thống còn cho phép. Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn; nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ. Việc có hủy được hay không phụ thuộc trạng thái đơn hàng và chính sách của cửa hàng."
+    }
+]
