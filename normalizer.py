@@ -1,23 +1,17 @@
 import re
 import unicodedata
+import json
+from pathlib import Path
+
+file_path = Path(__file__).parent / "normalization.json"
+
+with open(file_path, "r", encoding="utf-8") as file:
+    abbreviations = json.load(file)
 
 def normalize_question(text: str) -> str:
     text = unicodedata.normalize('NFC', text)
     text = text.lower()
     text = re.sub(r'[?!]+', '', text)
-    abbreviations = {
-        "sp": "sản phẩm",
-        "đh": "đơn hàng",
-        "dh": "đơn hàng",
-        "km": "khuyến mãi",
-        "bh": "bảo hành",
-        "vc": "vận chuyển",
-        "ck": "chuyển khoản",
-        "sdt": "số điện thoại",
-        "sđt": "số điện thoại",
-        "tk": "tài khoản",
-        "ad": "quản trị viên"
-    }
     words = text.split()
     text = ' '.join(abbreviations.get(word, word) for word in words)
     return text
