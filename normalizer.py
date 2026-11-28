@@ -3,7 +3,7 @@ import unicodedata
 import json
 from pathlib import Path
 
-file_path = Path(__file__).parent / "normalization.json"
+file_path = Path(__file__).parent / "responses" / "normalization.json"
 
 with open(file_path, "r", encoding="utf-8") as file:
     abbreviations = json.load(file)
