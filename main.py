@@ -53,7 +53,6 @@ while True:
         print(
             "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng. "
             "Chọn đơn cần xem để kiểm tra các trạng thái như đang xử lý, đang vận chuyển hoặc đã giao nếu hệ thống hiển thị. "
-            "Chatbot demo không kết nối dữ liệu đơn hàng nên chưa thể tra cứu trực tiếp theo mã đơn."
         )
     elif normalized_input in [
         "hủy đơn hàng",
@@ -109,7 +108,6 @@ while True:
         print(
             "Nếu muốn đổi hoặc trả sản phẩm, bạn hãy kiểm tra chính sách đổi trả chính thức của cửa hàng, bao gồm thời hạn yêu cầu, tình trạng sản phẩm và chứng từ cần có. "
             "Sau đó vào chi tiết đơn hàng để tìm chức năng yêu cầu đổi trả, hoặc liên hệ nhân viên hỗ trợ. "
-            "Chatbot demo không tự quyết định sản phẩm có đủ điều kiện đổi trả."
         )
     elif normalized_input in [
         "hoàn tiền",
@@ -126,7 +124,7 @@ while True:
         print(
             "Việc hoàn tiền thường được xem xét sau khi yêu cầu hủy, trả hàng hoặc khiếu nại được chấp nhận theo chính sách cửa hàng. "
             "Thời gian nhận tiền còn phụ thuộc phương thức thanh toán và bên xử lý thanh toán. "
-            "Bạn hãy kiểm tra trạng thái yêu cầu trong tài khoản hoặc liên hệ hỗ trợ; chatbot demo không truy cập tiến độ hoàn tiền thực tế."
+            "Bạn hãy kiểm tra trạng thái yêu cầu trong tài khoản hoặc liên hệ hỗ trợ."
         )
     elif normalized_input in [
         "bảo hành",
@@ -143,7 +141,6 @@ while True:
         print(
             "Để biết sản phẩm có được bảo hành hay không, bạn hãy xem mục thông tin bảo hành ở trang sản phẩm, hóa đơn hoặc phiếu bảo hành. "
             "Cần kiểm tra thời hạn, điều kiện áp dụng và nơi tiếp nhận bảo hành của cửa hàng hoặc nhà sản xuất. "
-            "Chatbot demo không thể xác minh thời hạn bảo hành của một đơn hàng cụ thể."
         )
     elif normalized_input in [
         "tìm sản phẩm",
@@ -162,7 +159,6 @@ while True:
         print(
             "Để tìm sản phẩm, bạn có thể nhập tên, loại sản phẩm hoặc từ khóa vào ô tìm kiếm trên website hoặc ứng dụng. "
             "Nếu có bộ lọc, hãy chọn danh mục, khoảng giá và đặc điểm mong muốn. "
-            "Chatbot demo này chưa có danh mục sản phẩm để tự đề xuất mẫu cụ thể."
         )
     elif normalized_input in [
         "giá sản phẩm",
@@ -181,8 +177,7 @@ while True:
     ]:
         print(
             "Giá sản phẩm thường phụ thuộc vào mẫu, phiên bản và chương trình ưu đãi đang áp dụng. "
-            "Bạn hãy mở trang chi tiết sản phẩm và chọn đúng phân loại để xem giá niêm yết tại thời điểm mua. "
-            "Chatbot demo hiện chưa kết nối bảng giá thực tế nên không thể báo một con số chính xác."            
+            "Bạn hãy mở trang chi tiết sản phẩm và chọn đúng phân loại để xem giá niêm yết tại thời điểm mua. "       
         )
     elif normalized_input in [
         "còn hàng",
@@ -201,7 +196,6 @@ while True:
         print(
             "Bạn hãy mở trang sản phẩm và kiểm tra trạng thái còn hàng hoặc hết hàng sau khi chọn đúng màu sắc, kích cỡ hay phiên bản. "
             "Nếu trang không hiển thị thông tin tồn kho, hãy liên hệ bộ phận hỗ trợ của cửa hàng. "
-            "Chatbot demo chưa truy cập được tồn kho theo thời gian thực."
         )
     elif normalized_input in [
         "khuyến mãi",
@@ -221,7 +215,6 @@ while True:
         print(
             "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán. "
             "Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng. "
-            "Chatbot demo không xác nhận mã nào còn hiệu lực ở thời điểm hiện tại."
         )
     elif normalized_input in [
         "phí vận chuyển",
@@ -240,7 +233,6 @@ while True:
         print(
             "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng. "
             "Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn. "
-            "Chatbot demo không tự tính được phí giao hàng thực tế."
         )
     elif normalized_input in [
         "giao hàng bao lâu",
