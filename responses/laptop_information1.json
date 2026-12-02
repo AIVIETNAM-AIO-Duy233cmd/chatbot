@@ -6,15 +6,9 @@
             "thương hiệu laptop",
             "shop bán laptop hãng nào"
         ],
-        "response": "Cửa hàng cung cấp laptop thuộc các thương hiệu ASUS, Acer, Dell, HP, Lenovo và MSI."
-    },
-    {
-        "intent": "laptop_category",
-        "keywords": [
-            "các loại laptop",
-            "dòng laptop",
-            "phân loại laptop"
-        ],
-        "response": "Cửa hàng cung cấp laptop gaming, văn phòng, học tập, lập trình và thiết kế đồ họa."
+        "response": ["Cửa hàng cung cấp laptop thuộc các thương hiệu ASUS, Acer, Dell, HP, Lenovo và MSI.",
+         "Các mặt hàng laptop này phục vụ nhu cầu học tập, làm việc văn phòng, lập trình, thiết kế đồ họa và chơi game.",
+         "Bạn có muốn tôi biết thêm thông tin về chương trinh khuyến mãi không?"]
     }
+   
 ]

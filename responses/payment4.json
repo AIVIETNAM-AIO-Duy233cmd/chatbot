@@ -18,6 +18,11 @@
             "thanh toán bằng thẻ",
             "trả tiền khi nhận"
         ],
-        "response": "Ở bước thanh toán, hệ thống sẽ hiển thị những phương thức cửa hàng thực sự hỗ trợ. Tùy từng cửa hàng, các lựa chọn có thể gồm thanh toán khi nhận hàng (COD), chuyển khoản, thẻ ngân hàng hoặc ví điện tử. Bạn nên kiểm tra tổng tiền và chỉ thanh toán qua kênh chính thức được hiển thị trên website hoặc ứng dụng."
+        "response":[
+            "Ở bước thanh toán, hệ thống sẽ hiển thị những phương thức cửa hàng thực sự hỗ trợ.",
+            "Tùy từng cửa hàng, các lựa chọn có thể gồm thanh toán khi nhận hàng (COD), chuyển khoản, thẻ ngân hàng hoặc ví điện tử.",
+            "Bạn nên kiểm tra tổng tiền và chỉ thanh toán qua kênh chính thức được hiển thị trên website hoặc ứng dụng." ,
+            "Bạn có muốn hỏi thêm về phí vận chuyển hoặc thời gian giao hàng không?"
+        ]
     }
 ]

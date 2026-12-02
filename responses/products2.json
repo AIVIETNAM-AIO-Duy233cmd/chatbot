@@ -16,45 +16,11 @@
             "tìm mua",
             "gợi ý sản phẩm"
         ],
-        "response": "Để tìm sản phẩm, bạn có thể nhập tên, loại sản phẩm hoặc từ khóa vào ô tìm kiếm trên website hoặc ứng dụng. Nếu có bộ lọc, hãy chọn danh mục, khoảng giá và đặc điểm mong muốn. Chatbot demo này chưa có danh mục sản phẩm để tự đề xuất mẫu cụ thể."
+        "response": [
+            "Bên chúng tôi cung cấp nhiều loại sản phẩm về laptop. Bạn có muốn hỏi thêm về các hãng laptop mà chúng tôi cung cấp không?"
+        ]
     },
-    {
-        "intent": "product_price",
-        "keywords": [
-            "giá sản phẩm",
-            "giá bao nhiêu",
-            "bao nhiêu tiền",
-            "xem giá",
-            "giá của",
-            "giá mẫu này",
-            "giá tiền",
-            "báo giá",
-            "giá bán",
-            "mức giá",
-            "giá con này",
-            "giá sp",
-            "giá chiếc này"
-        ],
-        "response": "Giá sản phẩm thường phụ thuộc vào mẫu, phiên bản và chương trình ưu đãi đang áp dụng. Bạn hãy mở trang chi tiết sản phẩm và chọn đúng phân loại để xem giá niêm yết tại thời điểm mua. Chatbot demo hiện chưa kết nối bảng giá thực tế nên không thể báo một con số chính xác."
-    },
-    {
-        "intent": "product_stock",
-        "keywords": [
-            "còn hàng",
-            "hết hàng",
-            "có sẵn không",
-            "còn trong kho",
-            "tồn kho",
-            "kiểm tra tồn kho",
-            "còn size",
-            "còn màu",
-            "hàng còn không",
-            "sản phẩm còn không",
-            "còn mẫu này không",
-            "còn bán không"
-        ],
-        "response": "Bạn hãy mở trang sản phẩm và kiểm tra trạng thái còn hàng hoặc hết hàng sau khi chọn đúng màu sắc, kích cỡ hay phiên bản. Nếu trang không hiển thị thông tin tồn kho, hãy liên hệ bộ phận hỗ trợ của cửa hàng. Chatbot demo chưa truy cập được tồn kho theo thời gian thực."
-    },
+    
     {
         "intent": "promotion",
         "keywords": [
@@ -72,6 +38,10 @@
             "coupon",
             "mã freeship"
         ],
-        "response": "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán. Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng. Chatbot demo không xác nhận mã nào còn hiệu lực ở thời điểm hiện tại."
+        "response": [
+            "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán.",
+            "Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng." ,
+            "Bạn có muốn bắt đầu đặt đơn hàng hay muốn hỏi về cách đặt hàng không?"
+        ]
     }
 ]

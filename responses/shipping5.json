@@ -16,7 +16,11 @@
             "ship có mất phí",
             "tính phí ship"
         ],
-        "response": "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng. Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn. Chatbot demo không tự tính được phí giao hàng thực tế."
+        "response": [
+            "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng.",
+            "Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn.",
+            "Bạn có muốn hỏi thêm về thời gian giao hàng không?"  
+        ]
     },
     {
         "intent": "delivery_time",
@@ -34,6 +38,11 @@
             "bao nhiêu ngày giao",
             "thời gian ship"
         ],
-        "response": "Thời gian giao hàng dự kiến phụ thuộc vào địa chỉ nhận, kho xuất hàng, đơn vị vận chuyển và thời điểm đặt mua. Bạn hãy kiểm tra thời gian dự kiến ở bước thanh toán hoặc trong chi tiết đơn hàng sau khi đặt. Đây chỉ là thời gian ước tính; chatbot demo chưa có dữ liệu vận chuyển trực tiếp."
+        "response": [
+            "Thời gian giao hàng dự kiến phụ thuộc vào địa chỉ nhận, kho xuất hàng, đơn vị vận chuyển và thời điểm đặt mua.",
+            "Bạn hãy kiểm tra thời gian dự kiến ở bước thanh toán hoặc trong chi tiết đơn hàng sau khi đặt.",
+            "Nếu có nhu cầu nhận gấp, bạn có thể chọn các phương thức giao nhanh nếu cửa hàng hỗ trợ.",
+            "Bạn có muốn hỏi thêm về chính sách đổi trả không?"
+        ]
     }
 ]

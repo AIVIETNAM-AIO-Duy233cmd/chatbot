@@ -15,7 +15,11 @@
             "yêu cầu trả hàng",
             "được trả hàng không"
         ],
-        "response": "Nếu muốn đổi hoặc trả sản phẩm, bạn hãy kiểm tra chính sách đổi trả chính thức của cửa hàng, bao gồm thời hạn yêu cầu, tình trạng sản phẩm và chứng từ cần có. Sau đó vào chi tiết đơn hàng để tìm chức năng yêu cầu đổi trả, hoặc liên hệ nhân viên hỗ trợ. Chatbot demo không tự quyết định sản phẩm có đủ điều kiện đổi trả."
+        "response": [
+            "Nếu muốn đổi hoặc trả sản phẩm, bạn hãy kiểm tra chính sách đổi trả chính thức của cửa hàng, bao gồm thời hạn yêu cầu, tình trạng sản phẩm và chứng từ cần có.",
+            "Sau đó vào chi tiết đơn hàng để tìm chức năng yêu cầu đổi trả, hoặc liên hệ nhân viên hỗ trợ.",
+            "Bạn có muốn hỏi thêm về hoàn tiền hoặc bảo hành không?"
+        ]
     },
     {
         "intent": "refund_policy",
@@ -31,7 +35,11 @@
             "bao giờ có tiền hoàn",
             "bao lâu nhận tiền hoàn"
         ],
-        "response": "Việc hoàn tiền thường được xem xét sau khi yêu cầu hủy, trả hàng hoặc khiếu nại được chấp nhận theo chính sách cửa hàng. Thời gian nhận tiền còn phụ thuộc phương thức thanh toán và bên xử lý thanh toán. Bạn hãy kiểm tra trạng thái yêu cầu trong tài khoản hoặc liên hệ hỗ trợ; chatbot demo không truy cập tiến độ hoàn tiền thực tế."
+        "response": [
+            "Việc hoàn tiền thường được xem xét sau khi yêu cầu hủy, trả hàng hoặc khiếu nại được chấp nhận theo chính sách cửa hàng.",
+            "Thời gian nhận tiền còn phụ thuộc phương thức thanh toán và bên xử lý thanh toán.",
+            "Bạn có muốn hỏi thêm về thời gian bảo hành không?"
+        ]
     },
     {
         "intent": "warranty_policy",
@@ -47,6 +55,11 @@
             "bảo hành ở đâu",
             "hết hạn bảo hành"
         ],
-        "response": "Để biết sản phẩm có được bảo hành hay không, bạn hãy xem mục thông tin bảo hành ở trang sản phẩm, hóa đơn hoặc phiếu bảo hành. Cần kiểm tra thời hạn, điều kiện áp dụng và nơi tiếp nhận bảo hành của cửa hàng hoặc nhà sản xuất. Chatbot demo không thể xác minh thời hạn bảo hành của một đơn hàng cụ thể."
+        "response": [
+            "Để biết sản phẩm có được bảo hành hay không, bạn hãy xem mục thông tin bảo hành ở trang sản phẩm, hóa đơn hoặc phiếu bảo hành.",
+            "Cần kiểm tra thời hạn, điều kiện áp dụng và nơi tiếp nhận bảo hành của cửa hàng hoặc nhà sản xuất.",
+            "Nếu bạn cần nhân viên hỗ trợ trực tiếp, hãy sử dụng mục Liên hệ, Trung tâm trợ giúp hoặc kênh chăm sóc khách hàng chính thức được công bố trên website hoặc ứng dụng của cửa hàng.",
+            "Khi trao đổi về đơn hàng, hãy chuẩn bị mã đơn và mô tả vấn đề; không cung cấp mật khẩu hay mã OTP cho người hỗ trợ."
+        ]
     }
 ]
