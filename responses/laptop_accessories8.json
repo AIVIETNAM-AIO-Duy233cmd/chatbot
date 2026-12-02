@@ -1,0 +1,20 @@
+[
+    {
+        "intent": "laptop_accessories",
+        "keywords": [
+            "phụ kiện laptop",
+            "phụ kiện đi kèm",
+            "laptop có sạc không"
+        ],
+        "response": "Phụ kiện đi kèm phụ thuộc vào mẫu laptop và gói sản phẩm của cửa hàng."
+    },
+    {
+        "intent": "laptop_gift",
+        "keywords": [
+            "quà tặng laptop",
+            "mua laptop được tặng gì",
+            "quà kèm laptop"
+        ],
+        "response": "Quà tặng phụ thuộc vào mẫu laptop và chương trình khuyến mãi đang áp dụng."
+    }
+]

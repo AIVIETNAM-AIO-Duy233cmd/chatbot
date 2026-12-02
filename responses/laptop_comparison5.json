@@ -1,0 +1,11 @@
+[
+    {
+        "intent": "laptop_comparison",
+        "keywords": [
+            "so sánh laptop",
+            "so sánh cấu hình",
+            "laptop nào tốt hơn"
+        ],
+        "response": "Bạn vui lòng cung cấp tên hai mẫu laptop muốn so sánh về cấu hình, hiệu năng, giá bán và nhu cầu sử dụng."
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "intent": "laptop_stock",
+        "keywords": [
+            "laptop còn hàng",
+            "laptop có sẵn không",
+            "tồn kho laptop"
+        ],
+        "response": "Bạn muốn kiểm tra tồn kho của mẫu laptop nào?"
+    },
+    {
+        "intent": "laptop_variant",
+        "keywords": [
+            "phiên bản laptop",
+            "màu laptop",
+            "các phiên bản cấu hình"
+        ],
+        "response": "Bạn vui lòng cung cấp tên laptop để kiểm tra các phiên bản cấu hình và màu sắc."
+    }
+]
