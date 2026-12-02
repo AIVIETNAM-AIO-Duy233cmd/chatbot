@@ -2,7 +2,7 @@ from normalizer import normalize_question
 
 print(
     "Xin chào! Mình là chatbot hỗ trợ khách hàng của cửa hàng trực tuyến. " 
-    "Bạn muốn tìm hiểu sản phẩm, giá bán, đặt hàng, vận chuyển hay chính sách đổi trả?"
+    "Bạn muốn tìm hiểu sản phẩm, đặt hàng, vận chuyển hay chính sách đổi trả?"
 )
 while True:
     user_input = input("Hỏi chatbot: ")
