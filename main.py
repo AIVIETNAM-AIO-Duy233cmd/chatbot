@@ -1,7 +1,7 @@
 from normalizer import normalize_question
 
 print(
-    "Xin chào! Mình là chatbot hỗ trợ khách hàng của cửa hàng trực tuyến(bản demo). " 
+    "Xin chào! Mình là chatbot hỗ trợ khách hàng của cửa hàng trực tuyến. " 
     "Bạn muốn tìm hiểu sản phẩm, giá bán, đặt hàng, vận chuyển hay chính sách đổi trả?"
 )
 while True:
@@ -14,24 +14,26 @@ while True:
         print("Chatbot: Vui lòng nhập câu hỏi.")
         continue
     if normalized_input in [
-            "cách đặt hàng",
-            "đặt hàng thế nào",
-            "hướng dẫn đặt hàng",
-            "mua hàng như thế nào",
-            "làm sao đặt hàng",
-            "đặt mua",
-            "tạo đơn hàng",
-            "đặt đơn mới",
-            "đặt hàng ở đâu",
-            "làm thế nào để mua",
-            "cách mua hàng",
-            "thêm vào giỏ hàng",
-            "cách chốt đơn"
-        ]:
+        "đặt hàng",
+        "cách đặt hàng",
+        "đặt hàng thế nào",
+        "hướng dẫn đặt hàng",
+        "mua hàng như thế nào",
+        "làm sao đặt hàng",
+        "đặt mua",
+        "tạo đơn hàng",
+        "đặt đơn mới",
+        "đặt hàng ở đâu",
+        "làm thế nào để mua",
+        "cách mua hàng",
+        "thêm vào giỏ hàng",
+        "cách chốt đơn"
+    ]:
         print(
-            "Bạn chọn sản phẩm và phân loại phù hợp, thêm vào giỏ hàng, kiểm tra số lượng rồi chuyển sang thanh toán. " 
-            "Tiếp theo, nhập địa chỉ nhận hàng, chọn phương thức vận chuyển và thanh toán được hỗ trợ, kiểm tra tổng tiền và xác nhận đơn. " 
-            "Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu."
+            "Bạn chọn sản phẩm và phân loại phù hợp, thêm vào giỏ hàng, kiểm tra số lượng rồi chuyển sang thanh toán. "
+            "Tiếp theo, nhập địa chỉ nhận hàng, chọn phương thức vận chuyển và thanh toán được hỗ trợ, kiểm tra tổng tiền và xác nhận đơn. "
+            "Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu. "
+            "Bạn có muốn hỏi thêm về kiểm tra đơn hàng hoặc hủy đơn không?"
         )
     elif normalized_input in [
         "kiểm tra đơn hàng",
@@ -53,6 +55,7 @@ while True:
         print(
             "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng. "
             "Chọn đơn cần xem để kiểm tra các trạng thái như đang xử lý, đang vận chuyển hoặc đã giao nếu hệ thống hiển thị. "
+            "Bạn có muốn hỏi thêm về cách hủy đơn hàng không hay cách thanh toán không?"
         )
     elif normalized_input in [
         "hủy đơn hàng",
@@ -67,10 +70,11 @@ while True:
     ]:
         print(
             "Bạn hãy mở chi tiết đơn hàng và tìm tùy chọn Hủy đơn nếu hệ thống còn cho phép. "
-            "Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn, nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ. "
+            "Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn; nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ. "
             "Việc có hủy được hay không phụ thuộc trạng thái đơn hàng và chính sách của cửa hàng."
         )
     elif normalized_input in [
+        "giá bán",
         "phương thức thanh toán",
         "thanh toán như thế nào",
         "thanh toán khi nhận hàng",
@@ -87,9 +91,10 @@ while True:
         "trả tiền khi nhận"
     ]:
         print(
-            "Ở bước thanh toán, hệ thống sẽ hiển thị những phương thức cửa hàng thực sự hỗ trợ."
+            "Ở bước thanh toán, hệ thống sẽ hiển thị những phương thức cửa hàng thực sự hỗ trợ. "
             "Tùy từng cửa hàng, các lựa chọn có thể gồm thanh toán khi nhận hàng (COD), chuyển khoản, thẻ ngân hàng hoặc ví điện tử. "
-            "Bạn nên kiểm tra tổng tiền và chỉ thanh toán qua kênh chính thức được hiển thị trên website hoặc ứng dụng."
+            "Bạn nên kiểm tra tổng tiền và chỉ thanh toán qua kênh chính thức được hiển thị trên website hoặc ứng dụng. "
+            "Bạn có muốn hỏi thêm về phí vận chuyển hoặc thời gian giao hàng không?"
         )
     elif normalized_input in [
         "đổi trả",
@@ -108,6 +113,7 @@ while True:
         print(
             "Nếu muốn đổi hoặc trả sản phẩm, bạn hãy kiểm tra chính sách đổi trả chính thức của cửa hàng, bao gồm thời hạn yêu cầu, tình trạng sản phẩm và chứng từ cần có. "
             "Sau đó vào chi tiết đơn hàng để tìm chức năng yêu cầu đổi trả, hoặc liên hệ nhân viên hỗ trợ. "
+            "Bạn có muốn hỏi thêm về hoàn tiền hoặc bảo hành không?"
         )
     elif normalized_input in [
         "hoàn tiền",
@@ -124,7 +130,7 @@ while True:
         print(
             "Việc hoàn tiền thường được xem xét sau khi yêu cầu hủy, trả hàng hoặc khiếu nại được chấp nhận theo chính sách cửa hàng. "
             "Thời gian nhận tiền còn phụ thuộc phương thức thanh toán và bên xử lý thanh toán. "
-            "Bạn hãy kiểm tra trạng thái yêu cầu trong tài khoản hoặc liên hệ hỗ trợ."
+            "Bạn có muốn hỏi thêm về thời gian bảo hành không?"
         )
     elif normalized_input in [
         "bảo hành",
@@ -141,8 +147,11 @@ while True:
         print(
             "Để biết sản phẩm có được bảo hành hay không, bạn hãy xem mục thông tin bảo hành ở trang sản phẩm, hóa đơn hoặc phiếu bảo hành. "
             "Cần kiểm tra thời hạn, điều kiện áp dụng và nơi tiếp nhận bảo hành của cửa hàng hoặc nhà sản xuất. "
+            "Nếu bạn cần nhân viên hỗ trợ trực tiếp, hãy sử dụng mục Liên hệ, Trung tâm trợ giúp hoặc kênh chăm sóc khách hàng chính thức được công bố trên website hoặc ứng dụng của cửa hàng. "
+            "Khi trao đổi về đơn hàng, hãy chuẩn bị mã đơn và mô tả vấn đề; không cung cấp mật khẩu hay mã OTP cho người hỗ trợ."
         )
     elif normalized_input in [
+        "sản phẩm",
         "tìm sản phẩm",
         "tìm hàng",
         "tư vấn sản phẩm",
@@ -157,45 +166,17 @@ while True:
         "gợi ý sản phẩm"
     ]:
         print(
-            "Để tìm sản phẩm, bạn có thể nhập tên, loại sản phẩm hoặc từ khóa vào ô tìm kiếm trên website hoặc ứng dụng. "
-            "Nếu có bộ lọc, hãy chọn danh mục, khoảng giá và đặc điểm mong muốn. "
+            "Bên chúng tôi cung cấp nhiều loại sản phẩm về laptop. Bạn có muốn hỏi thêm về các hãng laptop mà chúng tôi cung cấp không?"
         )
     elif normalized_input in [
-        "giá sản phẩm",
-        "giá bao nhiêu",
-        "bao nhiêu tiền",
-        "xem giá",
-        "giá của",
-        "giá mẫu này",
-        "giá tiền",
-        "báo giá",
-        "giá bán",
-        "mức giá",
-        "giá con này",
-        "giá sp",
-        "giá chiếc này"
+        "hãng laptop",
+        "thương hiệu laptop",
+        "shop bán laptop hãng nào"
     ]:
         print(
-            "Giá sản phẩm thường phụ thuộc vào mẫu, phiên bản và chương trình ưu đãi đang áp dụng. "
-            "Bạn hãy mở trang chi tiết sản phẩm và chọn đúng phân loại để xem giá niêm yết tại thời điểm mua. "       
-        )
-    elif normalized_input in [
-        "còn hàng",
-        "hết hàng",
-        "có sẵn không",
-        "còn trong kho",
-        "tồn kho",
-        "kiểm tra tồn kho",
-        "còn size",
-        "còn màu",
-        "hàng còn không",
-        "sản phẩm còn không",
-        "còn mẫu này không",
-        "còn bán không"
-    ]:
-        print(
-            "Bạn hãy mở trang sản phẩm và kiểm tra trạng thái còn hàng hoặc hết hàng sau khi chọn đúng màu sắc, kích cỡ hay phiên bản. "
-            "Nếu trang không hiển thị thông tin tồn kho, hãy liên hệ bộ phận hỗ trợ của cửa hàng. "
+            "Cửa hàng cung cấp laptop thuộc các thương hiệu ASUS, Acer, Dell, HP, Lenovo và MSI. "
+            "Các mặt hàng laptop này phục vụ nhu cầu học tập, làm việc văn phòng, lập trình, thiết kế đồ họa và chơi game. "
+            "Bạn có muốn tôi biết thêm thông tin về chương trinh khuyến mãi không?"
         )
     elif normalized_input in [
         "khuyến mãi",
@@ -215,8 +196,10 @@ while True:
         print(
             "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán. "
             "Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng. "
+            "Bạn có muốn bắt đầu đặt đơn hàng hay muốn hỏi về cách đặt hàng không?"
         )
     elif normalized_input in [
+        "vận chuyển",
         "phí vận chuyển",
         "phí ship",
         "ship bao nhiêu",
@@ -233,6 +216,7 @@ while True:
         print(
             "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng. "
             "Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn. "
+            "Bạn có muốn hỏi thêm về thời gian giao hàng không?"
         )
     elif normalized_input in [
         "giao hàng bao lâu",
@@ -251,26 +235,8 @@ while True:
         print(
             "Thời gian giao hàng dự kiến phụ thuộc vào địa chỉ nhận, kho xuất hàng, đơn vị vận chuyển và thời điểm đặt mua. "
             "Bạn hãy kiểm tra thời gian dự kiến ở bước thanh toán hoặc trong chi tiết đơn hàng sau khi đặt. "
-            "Đây chỉ là thời gian ước tính, chatbot demo chưa có dữ liệu vận chuyển trực tiếp."
-        )
-    elif normalized_input in [
-        "nhân viên tư vấn",
-        "gặp người thật",
-        "liên hệ hỗ trợ",
-        "liên hệ shop",
-        "hotline",
-        "chăm sóc khách hàng",
-        "gặp nhân viên",
-        "gặp tư vấn viên",
-        "số điện thoại shop",
-        "liên hệ cửa hàng",
-        "tổng đài",
-        "hỗ trợ trực tiếp",
-        "nói chuyện với nhân viên"
-    ]:
-        print(
-            "Nếu bạn cần nhân viên hỗ trợ trực tiếp, hãy sử dụng mục Liên hệ, Trung tâm trợ giúp hoặc kênh chăm sóc khách hàng chính thức được công bố trên website hoặc ứng dụng của cửa hàng. "
-            "Khi trao đổi về đơn hàng, hãy chuẩn bị mã đơn và mô tả vấn đề, không cung cấp mật khẩu hay mã OTP cho người hỗ trợ."
+            "Nếu có nhu cầu nhận gấp, bạn có thể chọn các phương thức giao nhanh nếu cửa hàng hỗ trợ. "
+            "Bạn có muốn hỏi thêm về chính sách đổi trả không?"
         )
     else:
-        print("Xin lỗi, mình chưa nhận diện được câu hỏi này. Bạn có thể hỏi rõ hơn, chẳng hạn: \"Cách đặt hàng?\", \"Phí ship bao nhiêu?\", \"Kiểm tra đơn hàng ở đâu?\" hoặc \"Chính sách đổi trả thế nào?\".")       
+        print("Xin lỗi, mình chưa nhận diện được câu hỏi này. Bạn có thể hỏi rõ hơn, chẳng hạn: \"Cách đặt hàng?\", \"Phí ship bao nhiêu?\", \"Kiểm tra đơn hàng ở đâu?\" hoặc \"Chính sách đổi trả thế nào?\".")
