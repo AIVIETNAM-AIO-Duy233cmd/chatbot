@@ -10,5 +10,4 @@ def load_data():
             continue
         with open(file_path, "r", encoding="utf-8") as file:
             data.extend(json.load(file))
-
     return data
