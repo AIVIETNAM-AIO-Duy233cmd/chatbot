@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechBot</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><a class="brand" href="/" aria-label="TechBot - cuộc trò chuyện mới"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M3 11 Q11 2 32 5 L48 5 Q45 12 36 12 H29 V21 H37 Q48 21 48 32 Q48 44 35 48 H20 V12 Q11 12 8 16 Z" fill="currentColor"/><path d="M29 29 H35 Q41 29 41 34 Q41 40 35 40 H29 Z" fill="white"/><path d="M29 12 H39 Q40 17 29 21 Z" fill="white"/></svg><span>TechBot</span></a></header>
+<main id="app" class="app">
+<section id="welcome" class="welcome"><h1>Xin chào! Mình là chatbot hỗ trợ khách hàng. Bạn muốn tìm hiểu sản phẩm, đặt hàng, vận chuyển hay chính sách đổi trả?</h1></section>
+<section id="messages" class="messages" aria-live="polite" aria-label="Cuộc trò chuyện"></section>
+<form id="chat-form" class="composer">
+<input id="message" placeholder="Hỏi TechBot" aria-label="Hỏi TechBot" autocomplete="off" required>
+<button id="send" type="submit" aria-label="Gửi câu hỏi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3M4 11l8-8 8 8"/></svg></button>
+</form>
+</main>
+<script src="/static/script.js"></script>
+</body>
+</html>
