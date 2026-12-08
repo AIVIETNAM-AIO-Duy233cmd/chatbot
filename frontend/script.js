@@ -3,7 +3,7 @@ const input = document.getElementById('message');
 const messages = document.getElementById('messages');
 const send = document.getElementById('send');
 const app = document.getElementById('app');
-const API_URL = '/chat';
+const API_URL = '/chatbot';
 
 function addMessage(role, content) {
     const box = document.createElement('article');
@@ -41,12 +41,12 @@ form.addEventListener('submit', async (event) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         pending.remove();
-        addMessage('bot', data.response);
+        addMessage('bot', data);
     } catch (error) {
-        pending.remove();
-        addMessage('bot', 'Không thể kết nối với TechBot. Vui lòng kiểm tra API và thử lại.').classList.add('error');
+    pending.remove();
+    addMessage('bot', 'Không thể kết nối với TechBot. Vui lòng kiểm tra API và thử lại.').classList.add('error');
     } finally {
-        send.disabled = false;
-        input.focus();
+    send.disabled = false;
+    input.focus();
     }
 });
