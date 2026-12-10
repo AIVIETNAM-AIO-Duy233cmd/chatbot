@@ -13,7 +13,13 @@
             "hoàn hàng",
             "đổi trả hàng",
             "yêu cầu trả hàng",
-            "được trả hàng không"
+            "được trả hàng không",
+            "doi tra",
+            "chinh sach doi tra",
+            "tra hang",
+            "doi hang",
+            "doi san pham",
+            "hoàn trả sản phẩm"
         ],
         "response": [
             "Nếu muốn đổi hoặc trả sản phẩm, bạn hãy kiểm tra chính sách đổi trả chính thức của cửa hàng, bao gồm thời hạn yêu cầu, tình trạng sản phẩm và chứng từ cần có.",
@@ -33,7 +39,11 @@
             "hoàn khoản tiền",
             "hoàn tiền chưa",
             "bao giờ có tiền hoàn",
-            "bao lâu nhận tiền hoàn"
+            "bao lâu nhận tiền hoàn",
+            "hoan tien",
+            "bao lau hoan tien",
+            "nhan lai tien",
+            "nhận lại tiền đã thanh toán"
         ],
         "response": [
             "Việc hoàn tiền thường được xem xét sau khi yêu cầu hủy, trả hàng hoặc khiếu nại được chấp nhận theo chính sách cửa hàng.",
@@ -53,7 +63,11 @@
             "điều kiện bảo hành",
             "phiếu bảo hành",
             "bảo hành ở đâu",
-            "hết hạn bảo hành"
+            "hết hạn bảo hành",
+            "bh",
+            "bao hanh",
+            "bao hanh bao lau",
+            "chinh sach bao hanh"
         ],
         "response": [
             "Để biết sản phẩm có được bảo hành hay không, bạn hãy xem mục thông tin bảo hành ở trang sản phẩm, hóa đơn hoặc phiếu bảo hành.",

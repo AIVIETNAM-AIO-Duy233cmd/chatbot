@@ -15,12 +15,19 @@
             "làm thế nào để mua",
             "cách mua hàng",
             "thêm vào giỏ hàng",
-            "cách chốt đơn"
+            "cách chốt đơn",
+            "dat hang",
+            "cach dat hang",
+            "huong dan dat hang",
+            "dat mua",
+            "cach mua hang",
+            "đặt đơn",
+            "chốt đơn"
         ],
         "response": [
             "Bạn chọn sản phẩm và phân loại phù hợp, thêm vào giỏ hàng, kiểm tra số lượng rồi chuyển sang thanh toán.",
             " Tiếp theo, nhập địa chỉ nhận hàng, chọn phương thức vận chuyển và thanh toán được hỗ trợ, kiểm tra tổng tiền và xác nhận đơn.",
-            " Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu.", 
+            " Sau khi đặt thành công, hãy lưu mã đơn hàng để tiện tra cứu.",
             " Bạn có muốn hỏi thêm về kiểm tra đơn hàng hoặc hủy đơn không?"
         ]
     },
@@ -41,10 +48,19 @@
             "đơn đi đến đâu",
             "đơn đã giao chưa",
             "đơn đã đến đâu",
-            "đơn hàng của tôi đâu rồi"
+            "đơn hàng của tôi đâu rồi",
+            "kiem tra don hang",
+            "tra cuu don hang",
+            "theo doi don",
+            "trang thai don hang",
+            "don hang dang o dau",
+            "don cua toi den dau",
+            "check đơn hàng",
+            "check đơn",
+            "tra đơn"
         ],
         "response": [
-            "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng.", 
+            "Để theo dõi đơn hàng, bạn hãy đăng nhập vào tài khoản mua sắm và tìm mục Đơn hàng hoặc Lịch sử mua hàng.",
             "Chọn đơn cần xem để kiểm tra các trạng thái như đang xử lý, đang vận chuyển hoặc đã giao nếu hệ thống hiển thị.",
             "Bạn có muốn hỏi thêm về cách hủy đơn hàng không hay cách thanh toán không?"
         ]
@@ -60,11 +76,15 @@
             "hủy đơn đã đặt",
             "cách hủy đơn",
             "hủy đơn mua",
-            "không muốn nhận đơn"
+            "không muốn nhận đơn",
+            "huy don",
+            "huy don hang",
+            "muon huy don",
+            "cach huy don"
         ],
         "response": [
-            "Bạn hãy mở chi tiết đơn hàng và tìm tùy chọn Hủy đơn nếu hệ thống còn cho phép.", 
-            "Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn; nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ." ,
+            "Bạn hãy mở chi tiết đơn hàng và tìm tùy chọn Hủy đơn nếu hệ thống còn cho phép.",
+            "Kiểm tra trạng thái đơn và xác nhận yêu cầu hủy theo hướng dẫn; nếu không còn nút hủy, bạn nên liên hệ bộ phận hỗ trợ.",
             "Việc có hủy được hay không phụ thuộc trạng thái đơn hàng và chính sách của cửa hàng."
         ]
     }

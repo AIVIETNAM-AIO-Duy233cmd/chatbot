@@ -14,13 +14,17 @@
             "loại sản phẩm",
             "có mẫu nào",
             "tìm mua",
-            "gợi ý sản phẩm"
+            "gợi ý sản phẩm",
+            "sp",
+            "san pham",
+            "tim san pham",
+            "co ban",
+            "tu van san pham"
         ],
         "response": [
             "Bên chúng tôi cung cấp nhiều loại sản phẩm về laptop. Bạn có muốn hỏi thêm về các hãng laptop mà chúng tôi cung cấp không?"
         ]
     },
-    
     {
         "intent": "promotion",
         "keywords": [
@@ -36,11 +40,19 @@
             "giảm bao nhiêu",
             "chương trình giảm giá",
             "coupon",
-            "mã freeship"
+            "mã freeship",
+            "km",
+            "khuyen mai",
+            "ma giam gia",
+            "ma uu dai",
+            "giam gia",
+            "mã sale",
+            "mã voucher",
+            "mã khuyến mại"
         ],
         "response": [
             "Bạn có thể xem các chương trình khuyến mãi và mã giảm giá tại trang ưu đãi hoặc bước thanh toán.",
-            "Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng." ,
+            "Hãy kiểm tra điều kiện áp dụng như giá trị đơn tối thiểu, sản phẩm hợp lệ và thời hạn sử dụng.",
             "Bạn có muốn bắt đầu đặt đơn hàng hay muốn hỏi về cách đặt hàng không?"
         ]
     }

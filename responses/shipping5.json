@@ -14,12 +14,20 @@
             "chi phí vận chuyển",
             "phí giao đến",
             "ship có mất phí",
-            "tính phí ship"
+            "tính phí ship",
+            "vc",
+            "phi ship",
+            "phi van chuyen",
+            "phi giao hang",
+            "tien ship",
+            "chi phí ship",
+            "tiền giao hàng",
+            "tiền vận chuyển"
         ],
         "response": [
             "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng.",
             "Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn.",
-            "Bạn có muốn hỏi thêm về thời gian giao hàng không?"  
+            "Bạn có muốn hỏi thêm về thời gian giao hàng không?"
         ]
     },
     {
@@ -36,7 +44,13 @@
             "giao trong bao lâu",
             "khi nào nhận hàng",
             "bao nhiêu ngày giao",
-            "thời gian ship"
+            "thời gian ship",
+            "giao hang bao lau",
+            "bao lau nhan hang",
+            "bao gio nhan duoc",
+            "thoi gian giao hang",
+            "khi nao giao toi",
+            "khi nao nhan hang"
         ],
         "response": [
             "Thời gian giao hàng dự kiến phụ thuộc vào địa chỉ nhận, kho xuất hàng, đơn vị vận chuyển và thời điểm đặt mua.",
