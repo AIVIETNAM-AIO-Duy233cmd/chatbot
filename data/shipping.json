@@ -1,36 +1,5 @@
 [
     {
-        "intent": "shipping_fee",
-        "keywords": [
-            "vận chuyển",
-            "phí vận chuyển",
-            "phí ship",
-            "ship bao nhiêu",
-            "tiền ship",
-            "phí giao hàng",
-            "giao hàng mất bao nhiêu tiền",
-            "giá ship",
-            "giá vận chuyển",
-            "chi phí vận chuyển",
-            "phí giao đến",
-            "ship có mất phí",
-            "tính phí ship",
-            "vc",
-            "phi ship",
-            "phi van chuyen",
-            "phi giao hang",
-            "tien ship",
-            "chi phí ship",
-            "tiền giao hàng",
-            "tiền vận chuyển"
-        ],
-        "response": [
-            "Phí vận chuyển có thể thay đổi theo địa chỉ nhận hàng, khối lượng sản phẩm, đơn vị giao hàng và ưu đãi đang áp dụng.",
-            "Bạn hãy nhập địa chỉ tại bước thanh toán để xem khoản phí dự kiến trước khi xác nhận đơn.",
-            "Bạn có muốn hỏi thêm về thời gian giao hàng không?"
-        ]
-    },
-    {
         "intent": "delivery_time",
         "keywords": [
             "giao hàng bao lâu",
