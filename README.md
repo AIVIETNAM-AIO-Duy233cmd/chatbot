@@ -133,13 +133,13 @@ pip install "fastapi[standard]"
 Khởi động API bằng đúng file backend đang khai báo ứng dụng. Ví dụ, nếu file `main.py` chứa biến `app = FastAPI()`:
 
 ```powershell
-fastapi dev main.py
+fastapi dev main_improve.py
 ```
 
 Hoặc sử dụng Uvicorn với cú pháp:
 
 ```powershell
-uvicorn <ten_module>:app --reload
+uvicorn main_improve:app --reload
 ```
 
 Thay `<ten_module>` bằng tên module thực tế chứa đối tượng `app`. Không sử dụng nguyên phần placeholder này làm lệnh chạy.
